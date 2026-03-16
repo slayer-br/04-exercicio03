@@ -1,7 +1,7 @@
-import type { Metadata } from "next";
+import type { Metadata} from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import Link from "next/link";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -25,6 +25,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <header>
+          <div>Exercício 03 - Catálogo de Espaçonaves</div>
+          <nav>
+            <Link href="/">Início</Link>
+            <Link href="/spaceships">Espaçonaves</Link>
+            <Link href="/categories">Categorias</Link>
+          </nav>
+        </header>
         {children}
       </body>
     </html>

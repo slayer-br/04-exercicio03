@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Catálogo de Espaçonaves - Star Wars 🚀
 
-## Getting Started
+Este é um projeto desenvolvido como parte do **Exercício 03** do módulo de **Next.js** da trilha Frontend da **OneBitCode**. O objetivo do projeto é criar uma aplicação web que funcione como um catálogo de naves espaciais do universo Star Wars, explorando os principais conceitos do Next.js.
 
-First, run the development server:
+## 🔗 Links
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Repositório:** [https://github.com/slayer-br/04-exercicio03](https://github.com/slayer-br/04-exercicio03)
+- **Deploy (Vercel):** [https://04-exercicio03-spaceships.vercel.app/](https://04-exercicio03-spaceships.vercel.app/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📋 Funcionalidades
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Página Inicial**: Apresentação do projeto e tecnologias utilizadas.
+- **Catálogo Completo**: Visualização de todas as naves disponíveis no banco de dados local.
+- **Detalhes da Nave**: Página dinâmica para cada nave, exibindo informações detalhadas como modelo, categoria e descrição.
+- **Filtro por Categorias**: Navegação por categorias (ex: Starfighter, Freighter, Bomber) para encontrar naves específicas.
+- **Layout Responsivo**: Interface adaptável para diferentes tamanhos de tela.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tecnologias Utilizadas
 
-## Learn More
+- [Next.js](https://nextjs.org/) (App Router)
+- [TypeScript](https://www.typescriptlang.org/)
+- [React](https://reactjs.org/)
+- CSS Moderno (Variáveis CSS e Módulos)
 
-To learn more about Next.js, take a look at the following resources:
+## 📂 Estrutura de Pastas
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/app`: Contém as rotas e componentes de página da aplicação.
+  - `/categories`: Rotas relacionadas às categorias de naves.
+  - `/spaceships`: Rotas relacionadas à exibição das naves e seus detalhes.
+- `src/data`: Armazena o arquivo `spaceships.json` com as informações das naves.
+- `public/images`: Contém as imagens das naves utilizadas no catálogo.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Como Executar o Projeto
 
-## Deploy on Vercel
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/slayer-br/04-exercicio03.git
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. Acesse a pasta do projeto:
+   ```bash
+   cd 04-exercicio03
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+4. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+
+5. Abra o navegador em [http://localhost:3000](http://localhost:3000).
+
+## 👤 Autor
+
+Desenvolvido por **Carlos**.
+
+💼 [LinkedIn](https://www.linkedin.com/in/carlos-alberto-da-silva-93758b270/) • 🌍 [GitHub](https://github.com/slayer-br)
+
+---
+
+## 📄 Licença
+
+Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+
+## ⚖️ Aviso Legal (Copyright Disclaimer)
+
+Este projeto foi desenvolvido exclusivamente para fins educacionais como parte de um curso de programação. **Star Wars** e todas as suas propriedades intelectuais (nomes de naves, personagens, imagens, etc.) são marcas registradas e pertencem à **Lucasfilm Ltd.** e à **The Walt Disney Company**. Este repositório não tem fins lucrativos e não é afiliado às empresas mencionadas.
+
+---
+
+Que a Força esteja com você! ✨
